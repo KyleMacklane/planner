@@ -1,0 +1,21 @@
+# Core Django
+Django
+djangorestframework
+
+# HTTP requests for ORS API
+requests
+
+# PDF manipulation
+pypdf
+PyPDF2
+
+# Polyline decoding for map geometry
+polyline
+
+# CORS for frontend development
+django-cors-headers
+
+gunicorn==21.2.0
+whitenoise==6.5.0
+pillow
+
